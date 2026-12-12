@@ -1,7 +1,10 @@
 # Flintglade Product Adapters
 
-Skills for Greenlit Goods feed preflight and Proscenium local webhook scenarios. Install the product separately under its own terms. This package contains instructions only and installs no software.
+These skills give an agent instructions for two Flintglade programs. Install each program separately under its own terms. The package includes no software.
 
-Both skills read the installed command's help before running it. Greenlit writes repairs to a new file. Proscenium sends synthetic requests only to a receiver on the local machine and needs its own licence for headless scenario runs.
+- **Greenlit Goods** checks a product feed and writes any repairs to a new file.
+- **Proscenium** sends synthetic webhooks to a receiver on the same computer. Running scenarios without the graphical interface requires a Proscenium license.
 
-See each skill's `SKILL.md`, `PRIVACY.md` and `TERMS.md`. Support: support@draconitic.com · https://draconitic.com
+Each skill checks the installed command's help before running it. See its `SKILL.md` for commands and `PRIVACY.md` and `TERMS.md` for the terms of use.
+
+For help, email support@draconitic.com or visit https://draconitic.com.
