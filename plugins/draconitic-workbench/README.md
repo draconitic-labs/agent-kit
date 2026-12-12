@@ -1,7 +1,11 @@
 # Draconitic Workbench
 
-Three local tools for agents: explicit-file evidence bundles, extension manifest review and typed JSON snapshot comparison. Python 3.10+; standard library only. Scripts run only when the agent invokes them. They make no network requests, install no hooks and change no harness permissions.
+Three tools run on your computer with Python 3.10 or newer. They use only the standard library.
 
-Each skill is self-contained; its `SKILL.md` gives the commands. Snapshot arrays are compared by index. Files stay on the computer unless the host agent or the user uploads them. See `PRIVACY.md` and `TERMS.md`.
+- **Evidence Pack** bundles the files you select and verifies their hashes.
+- **Manifest Review** checks which permissions a browser extension requests.
+- **Snapshot Diff** compares JSON values and their types. It matches array entries by index.
 
-Support: support@draconitic.com · https://draconitic.com
+Each skill lists its commands in `SKILL.md`. The scripts run only when invoked. They install no hooks, change no agent permissions and make no network requests. Files stay local unless you or the host agent upload them.
+
+See `PRIVACY.md` and `TERMS.md`. For help, email support@draconitic.com or visit https://draconitic.com.
