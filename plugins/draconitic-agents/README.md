@@ -1,7 +1,9 @@
 # Draconitic Agents
 
-Connects the public Draconitic evidence service at https://agents.draconitic.com/mcp. Six read tools expose dated corpus search, package identity evidence, dataset discovery, revision history, citation membership and exact claim-span checks. The public tools need no sign-in. Public service limits apply.
+The `draconitic-public-evidence` skill searches dated public records. You can list datasets, look up a package by its exact identifier and see what changed after a given date. A missing package means its status is unknown.
 
-The connection sends tool arguments to Draconitic Labs, so use public queries rather than private documents or credentials. A package missing from the corpus returns unknown. The plugin has no payment, account or spending workflow.
+Two more tools check whether a citation belongs to a record and whether a passage matches the recorded text.
 
-See the bundled `draconitic-public-evidence` skill, `PRIVACY.md` and `TERMS.md`. Support: support@draconitic.com · https://draconitic.com
+All six tools send their arguments to https://agents.draconitic.com/mcp. Use public queries only. Keep private documents and credentials out of them. The service has usage limits, requires no sign-in and offers no account or payment operations.
+
+See `PRIVACY.md` and `TERMS.md`. For help, email support@draconitic.com or visit https://draconitic.com.
